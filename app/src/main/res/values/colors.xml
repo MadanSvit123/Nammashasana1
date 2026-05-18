@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Parchment / Stone Theme -->
+    <color name="parchment_light">#F5E6C8</color>
+    <color name="parchment">#E8D5A3</color>
+    <color name="parchment_dark">#D4C08B</color>
+    <color name="stone_gray">#8B7D6B</color>
+    <color name="stone_dark">#5C4D3C</color>
+    <color name="stone_charcoal">#3E3228</color>
+
+    <!-- Earthy Accents -->
+    <color name="terracotta">#C65D3B</color>
+    <color name="terracotta_dark">#A3472A</color>
+    <color name="ochre">#C9A227</color>
+    <color name="ochre_dark">#A6851F</color>
+    <color name="sage_green">#6B8E6B</color>
+    <color name="sage_dark">#4A6B4A</color>
+
+    <!-- Functional -->
+    <color name="primary">@color/stone_charcoal</color>
+    <color name="primary_variant">@color/stone_dark</color>
+    <color name="secondary">@color/terracotta</color>
+    <color name="secondary_variant">@color/terracotta_dark</color>
+    <color name="background">@color/parchment_light</color>
+    <color name="surface">@color/parchment</color>
+    <color name="error">#B00020</color>
+    <color name="on_primary">@color/parchment_light</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_background">@color/stone_charcoal</color>
+    <color name="on_surface">@color/stone_dark</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="found_green">#4CAF50</color>
+    <color name="missing_red">#F44336</color>
+    <color name="warning_orange">#FF9800</color>
+</resources>

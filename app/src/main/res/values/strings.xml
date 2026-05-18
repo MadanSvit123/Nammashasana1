@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Shasane</string>
+    <string name="app_subtitle">Inscription Decoder – Karnataka\'s Heritage</string>
+
+    <!-- Navigation -->
+    <string name="nav_map">Find Shasane</string>
+    <string name="nav_camera">Photo Tag</string>
+    <string name="nav_story">Story View</string>
+    <string name="nav_alert">Preservation Alert</string>
+
+    <!-- Map -->
+    <string name="map_title">Heritage Trail</string>
+    <string name="map_subtitle">Documented Inscriptions Near You</string>
+    <string name="inscription_found">Found</string>
+    <string name="inscription_missing">Not Found</string>
+    <string name="distance_away">%1$s km away</string>
+    <string name="view_story">View Story</string>
+    <string name="directions">Get Directions</string>
+
+    <!-- Camera -->
+    <string name="camera_title">Tag a Shasane</string>
+    <string name="camera_hint">Photograph the inscription stone clearly</string>
+    <string name="capture">Capture</string>
+    <string name="retake">Retake</string>
+    <string name="add_to_map">Add to Map</string>
+    <string name="inscription_title_hint">Title / Location</string>
+    <string name="inscription_notes_hint">Notes about condition, text visibility...</string>
+    <string name="photo_saved">Photo saved successfully!</string>
+
+    <!-- Story -->
+    <string name="story_title">Story of the Stone</string>
+    <string name="translation">Translation</string>
+    <string name="original_text">Original Inscription</string>
+    <string name="historical_context">Historical Context</string>
+    <string name="ai_generated">AI-generated translation</string>
+    <string name="ruler">Ruler</string>
+    <string name="dynasty">Dynasty</string>
+    <string name="date">Date</string>
+    <string name="type">Type</string>
+    <string name="location">Location</string>
+
+    <!-- Alert -->
+    <string name="alert_title">Preservation Alert</string>
+    <string name="alert_subtitle">Report threats to historical stones</string>
+    <string name="alert_type_damage">Physical Damage</string>
+    <string name="alert_type_paint">Painted Over</string>
+    <string name="alert_type_demolition">Threatened with Demolition</string>
+    <string name="alert_type_neglect">Neglect / Overgrown</string>
+    <string name="describe_threat">Describe the threat...</string>
+    <string name="submit_alert">Submit Alert</string>
+    <string name="alert_submitted">Alert submitted! Thank you for protecting our heritage.</string>
+    <string name="attach_photo">Attach Photo</string>
+
+    <!-- Common -->
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="share">Share</string>
+    <string name="close">Close</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Something went wrong</string>
+    <string name="no_internet">Working offline. Some features may be limited.</string>
+    <string name="kannada_translation">ಕನ್ನಡ ಅನುವಾದ</string>
+    <string name="english_translation">English Translation</string>
+</resources>
